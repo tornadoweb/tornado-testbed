@@ -2,7 +2,7 @@
 # the weekly locks workflow regenerates it.
 # pin: thumbor==7.8.0
 # python: 3.13
-astroid==4.3.4
+astroid==4.4.0
 build==1.6.1
 cairocffi==1.7.1
 cairosvg==2.9.1
@@ -19,7 +19,7 @@ derpconf==0.8.4
 dill==0.4.1
 distlib==0.4.4
 execnet==2.1.2
-filelock==4.3.2
+filelock==4.3.3
 flake8==7.5.0
 identify==2.6.20
 iniconfig==2.3.1
@@ -52,7 +52,7 @@ pytest-cov==7.1.0
 pytest-tldr==0.2.6
 pytest-xdist==3.8.0
 pytest==7.4.4
-python-discovery==1.9.9
+python-discovery==1.9.10
 pytz==2026.6
 pywavelets==1.10.0
 pyyaml==6.0.4
@@ -69,7 +69,7 @@ tinycss2==1.5.1
 tomlkit==0.15.3
 unidecode==1.4.0
 urllib3==2.8.0
-virtualenv==21.15.14
+virtualenv==21.16.0
 webcolors==1.13
 webencodings==0.6.1
 yanc==0.3.3
