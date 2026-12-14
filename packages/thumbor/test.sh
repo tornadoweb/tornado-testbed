@@ -49,6 +49,15 @@ args=(
     # environment, not Tornado.
     --deselect tests/test_doctor.py::test_get_doctor_output_no_config
 
+    # The test's MockTransport implements only capture_event, but sentry-sdk 2
+    # makes capture_envelope abstract, so the mock cannot be instantiated and
+    # the test dies with a TypeError before reaching thumbor or Tornado. Drift:
+    # the lock moved sentry-sdk 1.45.1 -> 2.78.0, which thumbor's
+    # "sentry-sdk>=1.39.1,<3.0.0" allows. Fixed upstream in thumbor 37b7429
+    # (unreleased after 7.8.0); with that patch applied the test passes on
+    # sentry-sdk 2.78.0. Drop this once the pin includes that commit.
+    --deselect tests/error_handlers/test_sentry.py::SentryTestCase::test_when_error_occurs_should_have_called_client
+
     -q
 )
 

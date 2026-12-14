@@ -43,6 +43,9 @@ The whole unit suite runs (about 30s). Deselected, each with its reason in
   test, which expects every optional tool (ffmpeg among them) to be
   installed. Installing ffmpeg would be a large system dependency bought for
   no Tornado signal.
+- the Sentry error-handler test, whose mock transport cannot be instantiated
+  under sentry-sdk 2 (fixed upstream after 7.8.0; drop the deselect when the
+  pin includes thumbor 37b7429).
 
 `setup.sh` installs the `all` extra (pycurl, opencv, image-format plugins) and
 the `tests` extra, and refuses to continue unless `gifsicle` is on PATH:
