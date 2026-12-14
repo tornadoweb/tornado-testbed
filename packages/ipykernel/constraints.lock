@@ -10,7 +10,7 @@ debugpy==1.8.22
 decorator==5.3.2
 distlib==0.4.5
 executing==2.3.0
-filelock==4.5.3
+filelock==4.6.0
 flaky==3.8.1
 identify==2.6.20
 iniconfig==2.3.1
@@ -47,5 +47,5 @@ tqdm==4.70.1
 traitlets==5.16.1
 typing-extensions==4.16.0
 tzdata==2026.6
-virtualenv==21.17.5
+virtualenv==21.18.0
 wcwidth==0.9.6
