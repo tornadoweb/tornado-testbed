@@ -21,6 +21,13 @@ args=(
     # otherwise promote to errors.
     -W 'ignore::pytest.PytestWarning'
 
+    # Tornado 6.7 deprecates the xsrf_cookies setting (tornado 461fc81), which
+    # test_xsrf_cookies enables, and its filterwarnings=error turns the
+    # warning into a failure. A deliberate, announced Tornado change that is
+    # downstream's to migrate; matched by message so any other
+    # DeprecationWarning still fails. Remove once bokeh stops setting it.
+    -W 'ignore:The xsrf_cookies setting is deprecated:DeprecationWarning'
+
     tests/unit/bokeh/server/test_tornado__server.py
 
     -q
