@@ -19,7 +19,7 @@ derpconf==0.8.4
 dill==0.4.1
 distlib==0.4.5
 execnet==2.1.2
-filelock==4.5.3
+filelock==4.6.0
 flake8==7.5.0
 identify==2.6.20
 iniconfig==2.3.1
@@ -70,7 +70,7 @@ tinycss2==1.5.1
 tomlkit==0.15.3
 unidecode==1.4.0
 urllib3==2.8.0
-virtualenv==21.17.5
+virtualenv==21.18.0
 webcolors==1.13
 webencodings==0.6.1
 yanc==0.3.3
