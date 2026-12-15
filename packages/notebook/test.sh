@@ -16,4 +16,17 @@ read -ra cov <<<"${COV_ARGS---cov-config=/dev/null --cov=tornado --cov-report=te
 
 # notebook 7 is a thin JupyterLab-based frontend over jupyter_server, and
 # tests/test_app.py is the only test file it ships.
-python -m pytest tests/test_app.py -x -q "${cov[@]}"
+args=(
+    tests/test_app.py
+    -x
+    -q
+
+    # Tornado 6.7 deprecates the xsrf_cookies setting (tornado 461fc81), which
+    # jupyter_server (notebook's server) still enables, and notebook's
+    # filterwarnings=error turns the warning into a failure. A deliberate, announced Tornado change that is
+    # downstream's to migrate; matched by message so any other
+    # DeprecationWarning still fails. Remove once jupyter_server stops setting it.
+    -W 'ignore:The xsrf_cookies setting is deprecated:DeprecationWarning'
+)
+
+python -m pytest "${args[@]}" "${cov[@]}"

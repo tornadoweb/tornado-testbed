@@ -32,6 +32,13 @@ args=(
     # that warning into a failure. Unrelated to Tornado.
     -W 'ignore::jupyter_events.utils.JupyterEventsVersionWarning'
 
+    # Tornado 6.7 deprecates the xsrf_cookies setting (tornado 461fc81), which
+    # this project still enables, and its filterwarnings=error turns the
+    # warning into a failure. A deliberate, announced Tornado change that is
+    # downstream's to migrate; matched by message so any other
+    # DeprecationWarning still fails. Remove once jupyter_server stops setting it.
+    -W 'ignore:The xsrf_cookies setting is deprecated:DeprecationWarning'
+
     # jupyter_server's own order-dependent and subprocess-launching tests.
     # All three pass in isolation.
     --deselect tests/extension/test_launch.py
