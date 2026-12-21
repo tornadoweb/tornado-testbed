@@ -29,11 +29,12 @@ jobs:
       - name: Validate package definitions
         run: python3 scripts/validate_packages.py
 
+      # Linter versions are pinned in .github/lint-tools/requirements.txt.
       - name: shellcheck
-        run: uvx --from shellcheck-py shellcheck scripts/*.sh packages/*/*.sh tests/*.sh
+        run: uvx -c .github/lint-tools/requirements.txt --from shellcheck-py shellcheck scripts/*.sh packages/*/*.sh tests/*.sh
 
       - name: zizmor
-        run: uvx zizmor .github/workflows
+        run: uvx -c .github/lint-tools/requirements.txt zizmor .github/workflows
 
       - name: Harness self-tests
         run: tests/harness_test.sh

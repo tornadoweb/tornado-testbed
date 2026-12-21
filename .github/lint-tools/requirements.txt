@@ -1,0 +1,7 @@
+# Versions of the linters lint.yml runs, applied as uvx constraints.
+#
+# Pinned so a new linter release cannot turn every open pull request red at
+# once: a new shellcheck or zizmor arrives as its own dependabot PR, and any
+# new findings are fixed there.
+shellcheck-py==0.12.0.1
+zizmor==1.33.1

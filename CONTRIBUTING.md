@@ -36,7 +36,8 @@ generated is committed: no coverage reports, no result snapshots.
 ```bash
 python3 scripts/validate_packages.py   # definitions are well-formed
 tests/harness_test.sh                  # harness behaviour, offline
-shellcheck scripts/*.sh packages/*/*.sh
+uvx -c .github/lint-tools/requirements.txt --from shellcheck-py \
+    shellcheck scripts/*.sh packages/*/*.sh tests/*.sh   # the version CI pins
 ```
 
 Then run whatever you touched:
