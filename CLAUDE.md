@@ -64,7 +64,8 @@ in `REPORT.md` under "Gotchas worth knowing".
 ```bash
 python3 scripts/validate_packages.py
 tests/harness_test.sh
-shellcheck scripts/*.sh packages/*/*.sh
+uvx -c .github/lint-tools/requirements.txt --from shellcheck-py \
+    shellcheck scripts/*.sh packages/*/*.sh tests/*.sh   # the version CI pins
 ```
 
 To check that the gate still catches a real Tornado regression, replay

@@ -33,7 +33,7 @@ check() {
 new_root() {
     local root
     root="$(mktemp -d -p "${TMPROOT}")"
-    cp -r "${REPO}/scripts" "${root}/scripts"
+    cp -R "${REPO}/scripts" "${root}/scripts"
     # The real build constraints come along, so these tests exercise the same
     # install path a real run takes rather than routing around it.
     cp "${REPO}/build-constraints.txt" "${root}/build-constraints.txt"

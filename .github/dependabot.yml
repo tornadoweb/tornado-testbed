@@ -55,6 +55,17 @@ updates:
       - "dependencies"
       - "downstream-pin"
 
+  # The linters lint.yml runs. Pinned so a linter release cannot fail every
+  # open PR at once; a bump here is where its new findings get fixed.
+  - package-ecosystem: "pip"
+    directory: "/.github/lint-tools"
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "lint"
+    labels:
+      - "dependencies"
+
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
