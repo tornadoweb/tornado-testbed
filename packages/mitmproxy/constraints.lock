@@ -38,7 +38,7 @@ publicsuffix2==2.20191221
 pyasn1==0.6.5
 pycparser==3.12
 pygments==2.21.0
-pylsqpack==1.2.0
+pylsqpack==1.2.1
 pyopenssl==26.5.1
 pyparsing==3.3.3
 pyperclip==1.11.0
