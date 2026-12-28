@@ -5,7 +5,7 @@
 asttokens==3.0.2
 cfgv==3.5.0
 comm==0.2.3
-coverage==7.18.0
+coverage==7.18.1
 debugpy==1.8.23
 decorator==5.3.2
 distlib==0.4.5
@@ -33,13 +33,13 @@ prompt-toolkit==3.0.53
 psutil==7.2.2
 ptyprocess==0.7.0
 pure-eval==0.2.4
-pygments==2.21.0
+pygments==2.21.1
 pytest-asyncio==1.5.0
 pytest-cov==7.1.0
 pytest-timeout==2.4.0
 pytest==9.2.0
 python-dateutil==4.0.0
-python-discovery==1.9.15
+python-discovery==1.9.16
 pyyaml==6.0.5
 pyzmq==27.3.0
 stack-data==0.6.3
